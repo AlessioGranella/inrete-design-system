@@ -3,29 +3,23 @@
  * Fonte: ● rilevato · ◆ deciso · ○ derivato.
  */
 export type Fonte = '●' | '◆' | '○';
-export interface Colore { token: string; nome: string; hex: string; uso: string; fonte: Fonte; }
+export interface Colore { token: string; nome: string; hex: string; uso: string; fonte: Fonte; cmyk?: string; }
 
 export const COLORI_MARCHIO: Colore[] = [
-  { token: '--ir-rosso', nome: 'Rosso Inrete', hex: '#E4172A', fonte: '◆', uso: '«in» del logo, numeri chiave, link, filetti attivi, numero di pagina, città. Unico rosso ammesso.' },
-  { token: '--ir-grafite', nome: 'Grafite', hex: '#4A494A', fonte: '●', uso: '«rete» e payoff del logo. Non per il testo corrente.' },
+  { token: '--ir-rosso', nome: 'Rosso Inrete', hex: '#E40427', cmyk: 'C0 M100 Y85 K0', fonte: '◆', uso: '«in» del logo, numeri chiave, link, filetti attivi, numero di pagina, città. Unico rosso ammesso.' },
+  { token: '--ir-grafite', nome: 'Grafite', hex: '#4A4949', cmyk: 'C0 M0 Y0 K85', fonte: '◆', uso: '«rete» e payoff del logo. Non per il testo corrente.' },
   { token: '--ir-nero', nome: 'Nero', hex: '#000000', fonte: '●', uso: 'Testo corrente, titoli, numeri grandi.' },
   { token: '--ir-bianco', nome: 'Bianco', hex: '#FFFFFF', fonte: '●', uso: 'Fondo di tutte le pagine di contenuto.' },
 ];
 
 export const NEUTRI: Colore[] = [
-  { token: '--ir-grigio-etichetta', nome: 'Grigio etichetta', hex: '#434343', fonte: '●', uso: 'Etichetta di sezione, didascalie forti.' },
-  { token: '--ir-grigio-testo', nome: 'Grigio testo', hex: '#6B6B6B', fonte: '○', uso: 'Testo secondario, note. 5,33:1 su bianco.' },
-  { token: '--ir-grigio-filetto', nome: 'Grigio filetto', hex: '#DDDDDD', fonte: '●', uso: 'Bordi delle card, righe di tabella.' },
-  { token: '--ir-grigio-filigrana', nome: 'Grigio filigrana', hex: '#EBEBEB', fonte: '●', uso: 'Titoli in filigrana, parte grigia dell’anello.' },
-  { token: '--ir-grigio-fondo', nome: 'Grigio fondo', hex: '#ECECEC', fonte: '●', uso: 'Pagine divisorie, box delle icone, muro loghi.' },
-  { token: '--ir-grigio-forte', nome: 'Grigio forte', hex: '#DBDBDB', fonte: '●', uso: 'Filigrana sulle pagine divisorie, parole piene della copertina.' },
-  { token: '--ir-scuro', nome: 'Scuro', hex: '#272727', fonte: '●', uso: 'Fasce scure del sito.' },
-  { token: '--ir-salmone', nome: 'Salmone', hex: '#F9C5B7', fonte: '●', uso: 'Solo archi della copertina tipografica.' },
+  { token: '--ir-grigio-etichetta', nome: 'Grigio etichetta', hex: '#434343', fonte: '●', uso: 'Etichetta di sezione, didascalie, testo secondario. 9,89:1 su bianco.' },
+  { token: '--ir-grigio-filetto', nome: 'Grigio filetto', hex: '#DDDDDD', fonte: '●', uso: 'Bordi e righe di tabella, filigrane, parte grigia dell’anello, fondi grigi.' },
 ];
 
 export const SCALA_ROSSO: Record<number, string> = {
-  50: '#FFF0EE', 100: '#FFDDD9', 200: '#FFC0B9', 300: '#FF988F', 400: '#FA6962',
-  500: '#E4172A', 600: '#C5001A', 700: '#A70008', 800: '#8A0000', 900: '#6D0000',
+  50: '#FFF0EE', 100: '#FFDDD9', 200: '#FFC0B9', 300: '#FF9890', 400: '#FA6963',
+  500: '#E40427', 600: '#C4051D', 700: '#A6040C', 800: '#8A0001', 900: '#6D0001',
 };
 
 export const AREE: Colore[] = [
@@ -36,15 +30,9 @@ export const AREE: Colore[] = [
   { token: '--ir-area-healthcare', nome: 'Healthcare', hex: '#008B6A', fonte: '●', uso: 'Verde' },
 ];
 
-export const SOTTO_BRAND: Colore[] = [
-  { token: '--ir-digital-blu', nome: 'Inrete Digital', hex: '#003658', fonte: '●', uso: '«in» e punti del logo Digital.' },
-  { token: '--ir-inwork-blu', nome: 'Inwork', hex: '#0C75AC', fonte: '●', uso: 'Fascia del format sul sito.' },
-];
-
 export const FONT = {
   display: "'Montserrat', 'Arial Black', sans-serif",
   testo: "'Roboto', 'Helvetica Neue', Arial, sans-serif",
-  digital: "'Poppins', 'Roboto', sans-serif",
 } as const;
 
 export interface StileTesto { ruolo: string; classe: string; font: string; web: string; stampa: string; note: string; fonte: Fonte; }

@@ -4,7 +4,7 @@ import type { ReactNode, CSSProperties } from 'react';
 export function Anello({ className = 'ir-anello' }: { className?: string }) {
   return (
     <svg className={className} viewBox="0 0 50 50" aria-hidden="true">
-      <circle cx="25" cy="25" r="20" fill="none" stroke="var(--ir-grigio-filigrana)" strokeWidth="7.5" />
+      <circle cx="25" cy="25" r="20" fill="none" stroke="var(--ir-wm)" strokeWidth="7.5" />
       <circle cx="25" cy="25" r="20" fill="none" stroke="var(--ir-rosso)" strokeWidth="7.5" strokeDasharray="46 200" transform="rotate(75 25 25)" />
     </svg>
   );

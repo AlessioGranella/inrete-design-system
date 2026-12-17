@@ -27,11 +27,11 @@ export function Modelli() {
       <Blocco titolo={<>Pagina del company profile · A4 orizzontale <F f="●" /></>} nota="Pagina «testo + griglia foto» con le misure del PDF (1 px = 1 pt). Base per documenti, offerte e presentazioni.">
         <div className="dx-a4" style={{ transform: 'scale(.95)', marginBottom: -30 }}>
           <svg viewBox="0 0 50 50" style={{ position: 'absolute', left: 33, top: -27, width: 50, height: 50 }}>
-            <circle cx="25" cy="25" r="20" fill="none" stroke="#EBEBEB" strokeWidth="7.5" />
+            <circle cx="25" cy="25" r="20" fill="none" stroke="var(--ir-wm)" strokeWidth="7.5" />
             <circle cx="25" cy="25" r="20" fill="none" stroke="var(--ir-rosso)" strokeWidth="7.5" strokeDasharray="46 200" transform="rotate(75 25 25)" />
           </svg>
           <div className="ir-label" style={{ position: 'absolute', left: 35, top: 35 }}>Eventi</div>
-          <div style={{ position: 'absolute', right: -2, top: -17, textAlign: 'right', fontFamily: 'var(--ir-font-display)', fontWeight: 800, fontSize: 60, lineHeight: '64.8px', color: '#EBEBEB' }}>EVEN-<br />TI</div>
+          <div style={{ position: 'absolute', right: -2, top: -17, textAlign: 'right', fontFamily: 'var(--ir-font-display)', fontWeight: 800, fontSize: 60, lineHeight: '64.8px', color: 'var(--ir-wm)' }}>EVEN-<br />TI</div>
           <div style={{ position: 'absolute', left: 39, top: 91, width: 336, fontSize: 12, lineHeight: '16.6px' }}>
             <div style={{ fontWeight: 700, fontSize: 15, lineHeight: '20.7px', marginBottom: 10 }}>Eventi per creare relazioni, visibilità e impatto</div>
             <p style={{ margin: '0 0 12px' }}>Inrete <b>progetta e realizza eventi istituzionali, aziendali e pubblici</b>, curando ogni fase del processo: dall'<b>ideazione creativa</b> allo <b>sviluppo della brand identity</b>, dalla <b>selezione dei relatori alla logistica</b>, fino alla <b>comunicazione integrata</b>.</p>

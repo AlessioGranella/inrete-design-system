@@ -8,7 +8,6 @@ import '@fontsource/roboto/700-italic.css';
 import '@fontsource/montserrat/400.css';
 import '@fontsource/montserrat/700.css';
 import '@fontsource/montserrat/800.css';
-import '@fontsource/poppins/700.css';
 import '../styles/colors_and_type.css';
 import '../styles/components.css';
 import './docs.css';

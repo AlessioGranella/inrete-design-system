@@ -1,7 +1,7 @@
 """Genera src/marchio.ts dai tracciati del logo (public/brand/loghi/inrete-logo.svg).
 I primi 3 tracciati sono «in» (rosso), gli altri «rete» + payoff (grigio).
-Il vettoriale è una ricostruzione dal PNG del sito: quando arriva il file
-ufficiale di Inrete, sostituire l'SVG e rilanciare `npm run marchio`."""
+L'SVG è generato da ../Brandbook/build.py a partire dal logo originale
+(Brandbook/assets/inrete nuovo logo.ai): dopo ogni build ricopiarlo e rilanciare `npm run marchio`."""
 from pathlib import Path
 import re, json
 ROOT = Path(__file__).resolve().parents[1]

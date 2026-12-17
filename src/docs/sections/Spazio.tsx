@@ -15,7 +15,7 @@ export function Spazio() {
         </div>
       </Blocco>
       <Blocco titolo="Web" nota={<>Contenuti larghi 1180 px (a 1440 vanno da 130 a 1310), card distanziate di 20 px, griglia a 3 colonne su desktop. Fasce a tutta larghezza con 96 px sopra e sotto. <F f="●" /></>}>
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3,1fr)', gap: 20, padding: 20, background: 'var(--ir-grigio-fondo)' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3,1fr)', gap: 20, padding: 20, background: 'var(--ir-bg-soft)' }}>
           {[1, 2, 3, 4, 5, 6].map(n => <div key={n} style={{ height: 70, background: '#fff', borderBottom: '3px solid var(--ir-rosso)' }} />)}
         </div>
       </Blocco>
@@ -23,7 +23,7 @@ export function Spazio() {
         <div className="dx-a4" style={{ transform: 'scale(.9)', marginBottom: -60 }}>
           <div style={{ position: 'absolute', left: 35, right: 26, top: 0, bottom: 0, borderLeft: '1px dashed var(--ir-rosso)', borderRight: '1px dashed var(--ir-rosso)' }} />
           <div style={{ position: 'absolute', left: 35, top: 35, fontWeight: 700, fontSize: 15, color: '#434343' }}>ETICHETTA</div>
-          <div style={{ position: 'absolute', right: 0, top: -17, fontFamily: 'var(--ir-font-display)', fontWeight: 800, fontSize: 60, lineHeight: '64.8px', color: '#EBEBEB', textAlign: 'right' }}>FILI-<br />GRANA</div>
+          <div style={{ position: 'absolute', right: 0, top: -17, fontFamily: 'var(--ir-font-display)', fontWeight: 800, fontSize: 60, lineHeight: '64.8px', color: 'var(--ir-wm)', textAlign: 'right' }}>FILI-<br />GRANA</div>
           <div style={{ position: 'absolute', left: 39, top: 90, width: 336, height: 420, background: 'var(--ir-rosso-50)', padding: 10, fontSize: 12 }}>Colonna testo · 336 pt</div>
           <div style={{ position: 'absolute', left: 411, top: 124, width: 404, height: 385, display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 }}>
             {[1, 2, 3, 4, 5, 6].map(n => <div key={n} style={{ background: '#DDD' }} />)}

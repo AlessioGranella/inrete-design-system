@@ -17,8 +17,6 @@ export function Tipografia() {
             <p className="ir-body"><b>Montserrat 800</b> <F f="●" /><br />Numeri chiave, parole in filigrana, copertine, divisori. Sempre maiuscolo, interlinea stretta. Mai per titoli di testo o paragrafi.</p></div>
           <div><div style={{ fontWeight: 700, fontSize: 72, lineHeight: .95, borderBottom: '1px solid var(--ir-border)', paddingBottom: 16 }}>Aa Bb</div>
             <p className="ir-body"><b>Roboto 400 · 500 · 700 + corsivi</b> <F f="●" /><br />Titoli da H1 a H4, testo, etichette, menu, link, tabelle. Il grassetto evidenzia le parole chiave dentro il paragrafo.</p></div>
-          <div><div style={{ fontFamily: 'var(--ir-font-digital)', fontWeight: 700, fontSize: 72, lineHeight: .95, color: 'var(--ir-grafite)', borderBottom: '1px solid var(--ir-border)', paddingBottom: 16 }}>Digital</div>
-            <p className="ir-body"><b>Poppins 700</b> <F f="●" /><br />Solo per Inrete Digital. Non si usa nei materiali Inrete.</p></div>
         </div>
         <p className="dx-nota" style={{ marginTop: 20 }}>Scelta per i titoli: nel PDF i titoli sono già Roboto Bold e Montserrat compare solo nel display; sul sito Montserrat manca. Il sistema tiene questa divisione su entrambi i canali. <F f="◆" /></p>
       </Blocco>

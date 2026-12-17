@@ -1,7 +1,7 @@
 import { useEffect, useState, type JSX } from 'react';
 import { Logo } from '../components/Logo';
 import { Inizio } from './sections/Inizio';
-import { Marchio, SottoBrand } from './sections/Marchio';
+import { Marchio } from './sections/Marchio';
 import { Colore } from './sections/Colore';
 import { Tipografia } from './sections/Tipografia';
 import { Spazio } from './sections/Spazio';
@@ -14,7 +14,6 @@ const NAV: { gruppo: string; voci: { id: string; label: string; el: JSX.Element 
   { gruppo: 'Partire da qui', voci: [{ id: 'inizio', label: 'Come funziona', el: <Inizio /> }] },
   { gruppo: 'Marchio', voci: [
     { id: 'marchio', label: 'Logo e versioni', el: <Marchio /> },
-    { id: 'sotto-brand', label: 'Sotto-brand e co-branding', el: <SottoBrand /> },
   ]},
   { gruppo: 'Fondamenta', voci: [
     { id: 'colore', label: 'Colore', el: <Colore /> },
@@ -43,7 +42,7 @@ export function App() {
   return (
     <div className="dx ir">
       <nav className="dx-nav">
-        <div className="dx-nav__brand"><Logo larghezza={150} /><small>Design System · v0.1</small></div>
+        <div className="dx-nav__brand"><Logo larghezza={150} /><small>Design System · v0.2</small></div>
         {NAV.map(g => (
           <div className="dx-nav__group" key={g.gruppo}>
             <h5>{g.gruppo}</h5>

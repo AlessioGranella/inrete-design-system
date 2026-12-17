@@ -11,8 +11,9 @@ Design system di **Inrete** (società del gruppo OpenEconomics). È il brand di 
 - Docs: `src/docs/` (solo italiano). Font da `@fontsource`.
 
 ## Regole non negoziabili
-1. Un solo rosso: **#E4172A** (rosso del logo, ◆ 17/12/2026). Mai #E40927, #E40428, #FF0000.
-2. Montserrat 800 solo display (numeri, filigrane, copertine). Titoli e testi in Roboto. Poppins solo Inrete Digital.
+1. Un solo rosso: **#E40427** = C0 M100 Y85 K0 (dal logo originale .ai, ◆ 17/12/2026). Grafite #4A4949 = K85. Mai #E4172A, #E40927, #FF0000.
+   Neutri: solo grigio etichetta #434343 e grigio filetto #DDDDDD. Niente sotto-brand (Inrete Digital, Inwork) nel sistema.
+2. Montserrat 800 solo display (numeri, filigrane, copertine). Titoli e testi in Roboto.
 3. Spigoli vivi, niente ombre né sfumature.
 4. Il logo non si ricompone con un font: `<Logo />` o SVG.
 5. Colori delle aree di servizio solo per distinguere le aree.
@@ -22,6 +23,7 @@ Design system di **Inrete** (società del gruppo OpenEconomics). È il brand di 
 ## Gotcha
 - Se cambia un colore: aggiornare insieme `colors_and_type.css`, `tokens.ts`, `../DESIGN.md` e `RED` in `../Brandbook/build.py`
   (rigenera brandbook e SVG), poi ricopiare gli SVG in `public/brand/loghi/` e `npm run marchio`.
-- Il logo SVG è una ricostruzione dal PNG del sito: quando arriva l'originale, sostituirlo e rilanciare `npm run marchio`.
+- Logo: fonte = `../Brandbook/assets/inrete nuovo logo.ai` (CMYK). build.py ne estrae i tracciati con pdftocairo.
+  CMYK → sRGB: Coated FOGRA39, colorimetrico relativo + compensazione del punto nero (come Illustrator).
 - Path degli asset sempre via `asset()` (`src/asset.ts`).
 - Icone delle sedi solo raster (dal PDF).

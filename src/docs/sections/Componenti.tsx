@@ -33,7 +33,7 @@ export function Componenti() {
 <LinkAzione ⟦chiaro⟧>Leggi lo studio</LinkAzione>`}>
         <div style={{ display: 'flex', gap: 48, alignItems: 'center' }}>
           <LinkAzione />
-          <div style={{ background: 'var(--ir-inwork-blu)', padding: '20px 30px' }}><LinkAzione chiaro /></div>
+          <div style={{ background: 'var(--ir-rosso)', padding: '20px 30px' }}><LinkAzione chiaro /></div>
         </div>
       </Demo>
       <Demo fonte="○" titolo="Pulsante" nota="Il sito non ha pulsanti pieni. Per moduli e CTA principali: rosso pieno, uno per vista; contorno nero per l'azione secondaria." codice={`<Pulsante>Invia la richiesta</Pulsante>
@@ -56,7 +56,7 @@ export function Componenti() {
           <EtichettaArea area="healthcare">Healthcare</EtichettaArea>
         </div>
       </Demo>
-      <Demo fonte="●" titolo="Fasce" nota="A tutta larghezza: bianca, grigia, scura #272727 o rossa. La fascia rossa si usa al massimo una volta per pagina." codice={`<Fascia fondo="⟦scura⟧">…</Fascia>   // bianca · grigia · scura · rossa`}>
+      <Demo fonte="●" titolo="Fasce" nota="A tutta larghezza: bianca, grigia (grigio filetto), scura (nero) o rossa. La fascia rossa si usa al massimo una volta per pagina." codice={`<Fascia fondo="⟦scura⟧">…</Fascia>   // bianca · grigia · scura · rossa`}>
         <div style={{ margin: -40 }}>
           <Fascia fondo="scura" style={{ padding: '48px 0' }}><TitoloSezione chiaro>Chi ci ha scelto</TitoloSezione><p style={{ margin: 0 }}>Testo bianco su fondo scuro.</p></Fascia>
           <Fascia fondo="rossa" style={{ padding: '32px 0' }}><b>Esclusiva per gestione eventi e comunicazione di Regione Lombardia</b></Fascia>

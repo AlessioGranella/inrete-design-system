@@ -9,19 +9,19 @@ export function Inizio() {
       intro="Colori, caratteri, spazi e componenti di Inrete, pronti per siti, landing, documenti e presentazioni.">
       <Blocco titolo="Da dove viene">
         <p className="ir-body" style={{ maxWidth: '68ch' }}>
-          Inrete non ha un manuale d'identità. Questo sistema traduce in codice il <a href={asset('brand/Inrete_Brandbook_v0.1.pdf')}>brandbook v0.1</a>,
-          che a sua volta raccoglie le regole già in uso nel <b>company profile 2025</b> e nel sito <b>in-rete.net</b>.
+          Inrete non ha un manuale d'identità. Questo sistema traduce in codice il <a href={asset('brand/Inrete_Brandbook_v0.2.pdf')}>brandbook v0.2</a>,
+          che a sua volta raccoglie le regole già in uso nel <b>company profile 2025</b> e nel sito <b>in-rete.net</b> e nel logo originale (file Illustrator).
           Ogni regola dichiara la sua origine:
         </p>
         <Elenco voci={[
           <><F f="●" /> applicata nei materiali di Inrete: misura o colore letto dai file</>,
-          <><F f="◆" /> decisa in fase di progetto: il rosso definitivo è quello del logo, <b>#E4172A</b></>,
+          <><F f="◆" /> decisa in fase di progetto: i colori dal logo originale (rosso <b>#E40427</b>, C0 M100 Y85 K0) e due soli grigi neutri</>,
           <><F f="○" /> aggiunta per completare il sistema (scale, stati, mobile, pulsante): da confermare con Inrete</>,
         ]} />
       </Blocco>
       <Blocco titolo="Cinque regole">
         <Elenco rosso voci={[
-          <><b>Un solo rosso</b>, #E4172A, in piccole dosi: numeri, link, filetti, etichette. Il resto è bianco, nero e grigi.</>,
+          <><b>Un solo rosso</b>, #E40427, in piccole dosi: numeri, link, filetti, etichette. Il resto è bianco, nero e due grigi.</>,
           <><b>Montserrat ExtraBold solo per il display</b> (numeri chiave, parole in filigrana, copertine). Tutti i titoli e i testi in <b>Roboto</b>.</>,
           <><b>Spigoli vivi</b> ovunque, niente ombre, niente sfumature.</>,
           <><b>Il logo non si ricompone</b> con un font: componente {'<Logo />'} o file SVG.</>,

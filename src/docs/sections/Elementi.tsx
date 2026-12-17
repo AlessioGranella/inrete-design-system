@@ -8,7 +8,7 @@ export function Elementi() {
       <Blocco titolo="Anello + etichetta" nota={<>In testa a ogni sezione, a filo del margine sinistro. Il mezzo anello è tagliato dal bordo superiore. <F f="●" /></>}>
         <div className="dx-palco" style={{ justifyContent: 'flex-start', minHeight: 120, paddingTop: 30, overflow: 'hidden' }}><TestaSezione>Chi siamo</TestaSezione></div>
       </Blocco>
-      <Blocco titolo="Parola in filigrana" nota={<>Nome della sezione in Montserrat 800 #EBEBEB, allineato a destra, che esce dalla pagina. Sulle pagine divisorie è enorme e #DBDBDB su #ECECEC. <F f="●" /></>}>
+      <Blocco titolo="Parola in filigrana" nota={<>Nome della sezione in Montserrat 800 grigio filetto #DDDDDD, allineato a destra, che esce dalla pagina. Sulle pagine divisorie è enorme e bianco su grigio filetto. <F f="●" /></>}>
         <div className="dx-griglia" style={{ ['--min' as string]: '340px' }}>
           <div className="dx-palco ir-filigrana-wrap" style={{ minHeight: 200, alignItems: 'flex-end', justifyContent: 'flex-start' }}>
             <div className="ir-filigrana" style={{ fontSize: 72 }}>CHI SIA-<br />MO</div><span className="ir-label">Pagina di contenuto</span></div>
@@ -31,7 +31,7 @@ export function Elementi() {
         </div>
         <p className="dx-didascalia">Tutti e tre <F f="●" /></p>
       </Blocco>
-      <Blocco titolo="Copertina tipografica" nota={<>Muro di parole dei servizi e delle città in Montserrat 800: parole piene #DBDBDB alternate a parole solo contorno, alcune ruotate di 90°, archi salmone #F9C5B7 su una lettera tonda, logo al centro. Solo copertine e retro. <F f="●" /></>}>
+      <Blocco titolo="Copertina tipografica" nota={<>Muro di parole dei servizi e delle città in Montserrat 800: parole piene alternate a parole solo contorno, tutte in grigio filetto #DDDDDD, alcune ruotate di 90°, logo al centro. Solo copertine e retro. <F f="●" /></>}>
         <img className="dx-img" style={{ maxWidth: 640 }} src={asset('brand/elementi/pagina_01.jpg')} alt="Copertina del company profile" />
       </Blocco>
     </Pagina>
@@ -46,7 +46,7 @@ export function Immagini() {
           {['foto_lobbying', 'foto_eventi', 'foto_media'].map(f => <img key={f} className="dx-img" src={asset(`brand/foto/${f}.jpg`)} alt="" />)}
         </div>
       </Blocco>
-      <Blocco titolo="Icone" nota={<>Monumenti delle sedi (Duomo, Colosseo, Atomium) in rosso pieno, tratto spesso, su quadrati #ECECEC; social in cerchi rossi. Disponibili solo raster dal PDF: i vettoriali vanno chiesti a Inrete. <F f="●" /></>}>
+      <Blocco titolo="Icone" nota={<>Monumenti delle sedi (Duomo, Colosseo, Atomium) in rosso pieno, tratto spesso, su quadrati grigio filetto #DDDDDD; social in cerchi rossi. Disponibili solo raster dal PDF: i vettoriali vanno chiesti a Inrete. <F f="●" /></>}>
         <div className="dx-griglia" style={{ ['--min' as string]: '320px' }}>
           <img className="dx-img" src={asset('brand/elementi/icone_sedi.jpg')} alt="Icone delle sedi" />
           <img className="dx-img" src={asset('brand/elementi/social.jpg')} alt="Icone social" />

@@ -1,8 +1,9 @@
 /* ============================================================================
    INRETE — Design System · Fondamenta: colore, tipografia, spazio, forma.
 
-   ● = rilevato (company profile 2025 e sito in-rete.net, vedi brandbook v0.1)
-   ◆ = deciso con Alessio (17/12/2026): rosso definitivo = rosso del logo
+   ● = rilevato (company profile 2025 e sito in-rete.net, vedi brandbook v0.2)
+   ◆ = deciso con Alessio (17/12/2026): colori del logo dal file originale .ai
+       (CMYK → sRGB con Coated FOGRA39, colorimetrico relativo + BPC); due soli neutri
    ○ = derivato per completare il sistema (da confermare con Inrete)
 
    Fonte di verità dei token. Specchio JS in ../tokens.ts: tenerli allineati
@@ -12,33 +13,26 @@
 /* -------------------------------------------------------------- CARATTERI
    ● Montserrat ExtraBold: display (numeri chiave, filigrane, parole di copertina)
    ● Roboto: titoli, testo, interfaccia
-   ● Poppins Bold: solo il sotto-brand Inrete Digital
    Pacchetti @fontsource (OFL / Apache 2.0), importati in docs/main.tsx. */
 
 :root {
   /* ============================================== PALETTE DEL MARCHIO */
-  --ir-rosso:   #E4172A;  /* ◆ Rosso Inrete — dal logo. Unico rosso ammesso */
-  --ir-grafite: #4A494A;  /* ● «rete» e payoff del logo */
+  --ir-rosso:   #E40427;  /* ◆ Rosso Inrete — logo .ai, C0 M100 Y85 K0. Unico rosso ammesso */
+  --ir-grafite: #4A4949;  /* ◆ «rete» e payoff del logo — K85 */
   --ir-nero:    #000000;  /* ● testo corrente e titoli */
   --ir-bianco:  #FFFFFF;  /* ● fondo delle pagine */
 
-  /* ---------------------------------------------------------- NEUTRI
-     ● Nei materiali ci sono 5 grigi chiari quasi uguali (#EBEBEB, #ECECEC,
-     #EFEFEF, #DBDBDB, #D2D2D2): ○ ridotti a tre livelli. */
-  --ir-grigio-etichetta: #434343;  /* ● etichetta di sezione */
-  --ir-grigio-testo:     #6B6B6B;  /* ○ testo secondario (5,33:1 su bianco) */
-  --ir-grigio-filetto:   #DDDDDD;  /* ● bordi card e tabelle (sito) */
-  --ir-grigio-filigrana: #EBEBEB;  /* ● titoli in filigrana, parte grigia dell'anello */
-  --ir-grigio-fondo:     #ECECEC;  /* ● pagine divisorie, box icone, muro loghi */
-  --ir-grigio-forte:     #DBDBDB;  /* ● filigrana sulle pagine divisorie */
-  --ir-scuro:            #272727;  /* ● fasce scure del sito */
-  --ir-salmone:          #F9C5B7;  /* ● solo archi della copertina tipografica */
+  /* ---------------------------------------------------------- NEUTRI ◆
+     Solo due. I grigi chiari dei materiali (#EBEBEB, #ECECEC, #EFEFEF,
+     #DBDBDB, #D2D2D2) diventano tutti il grigio filetto. */
+  --ir-grigio-etichetta: #434343;  /* ● etichette, didascalie, testo secondario (9,89:1) */
+  --ir-grigio-filetto:   #DDDDDD;  /* ● bordi, filigrane, anello, fondi grigi */
 
   /* ------------------------------------------------ SCALA DEL ROSSO ○
      OKLab, stessa tinta del 500. Per stati di interfaccia e grafici:
      nel marchio e nei testi si usa solo il 500. */
-  --ir-rosso-50:#FFF0EE; --ir-rosso-100:#FFDDD9; --ir-rosso-200:#FFC0B9; --ir-rosso-300:#FF988F; --ir-rosso-400:#FA6962;
-  --ir-rosso-500:#E4172A; --ir-rosso-600:#C5001A; --ir-rosso-700:#A70008; --ir-rosso-800:#8A0000; --ir-rosso-900:#6D0000;
+  --ir-rosso-50:#FFF0EE; --ir-rosso-100:#FFDDD9; --ir-rosso-200:#FFC0B9; --ir-rosso-300:#FF9890; --ir-rosso-400:#FA6963;
+  --ir-rosso-500:#E40427; --ir-rosso-600:#C4051D; --ir-rosso-700:#A6040C; --ir-rosso-800:#8A0001; --ir-rosso-900:#6D0001;
 
   /* ---------------------------------------- AREE DI SERVIZIO ●
      Solo per distinguere le cinque aree (infografica, grafici, segnaposti).
@@ -49,23 +43,20 @@
   --ir-area-digital:      #E83C3C;
   --ir-area-healthcare:   #008B6A;
 
-  /* ------------------------------------------- SOTTO-BRAND ● */
-  --ir-digital-blu: #003658;  /* Inrete Digital */
-  --ir-inwork-blu:  #0C75AC;  /* Inwork · Relazioni & Istituzioni */
-
   /* ------------------------------------------------ TOKEN SEMANTICI
      I componenti usano solo questi. */
   --ir-bg:            var(--ir-bianco);
-  --ir-bg-soft:       var(--ir-grigio-fondo);
-  --ir-bg-dark:       var(--ir-scuro);
+  --ir-bg-soft:       var(--ir-grigio-filetto);
+  --ir-bg-dark:       var(--ir-nero);
   --ir-bg-brand:      var(--ir-rosso);
 
   --ir-fg:            var(--ir-nero);
   --ir-fg-label:      var(--ir-grigio-etichetta);
-  --ir-fg-muted:      var(--ir-grigio-testo);
-  --ir-fg-accent:     var(--ir-rosso);      /* 4,71:1 su bianco: ok anche per testo */
+  --ir-fg-muted:      var(--ir-grigio-etichetta);
+  --ir-fg-accent:     var(--ir-rosso);      /* 4,83:1 su bianco: ok anche per testo */
   --ir-on-dark:       var(--ir-bianco);
-  --ir-on-brand:      var(--ir-bianco);     /* 4,71:1 */
+  --ir-on-brand:      var(--ir-bianco);     /* 4,83:1 */
+  --ir-wm:            var(--ir-grigio-filetto); /* filigrane e anello */
 
   --ir-border:        var(--ir-grigio-filetto);
   --ir-border-strong: var(--ir-nero);
@@ -75,7 +66,6 @@
   /* ---------------------------------------------------- FAMIGLIE */
   --ir-font-display: 'Montserrat', 'Arial Black', sans-serif;
   --ir-font:         'Roboto', 'Helvetica Neue', Arial, sans-serif;
-  --ir-font-digital: 'Poppins', 'Roboto', sans-serif;
 
   /* ----------------------------------------- SCALA TIPOGRAFICA — WEB
      ● dal sito (1440 px): titolo pagina 60/71, sezione 40, card 24/30,
@@ -98,7 +88,7 @@
   /* ----------------------------------------- SCALA TIPOGRAFICA — STAMPA ●
      Company profile A4 orizzontale (842 × 595 pt). */
   --ir-pt-display:   70pt;  /* numeri chiave, Montserrat 800 */
-  --ir-pt-filigrana: 60pt;  /* Montserrat 800 / 64,8 pt, #EBEBEB */
+  --ir-pt-filigrana: 60pt;  /* Montserrat 800 / 64,8 pt, grigio filetto */
   --ir-pt-titolo:    15pt;  /* Roboto Bold / 20,7 pt */
   --ir-pt-etichetta: 15pt;  /* Roboto Bold maiuscolo, #434343 */
   --ir-pt-testo:     12pt;  /* Roboto Regular / 16,6 pt */

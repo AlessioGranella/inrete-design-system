@@ -7,13 +7,13 @@ export function Marchio() {
   return (
     <Pagina etichetta="Marchio" filigrana={<>LO-<br />GO</>} titolo="Logo e versioni"
       intro="«in» rosso, «rete» grafite, payoff serif centrato sotto. Si usa sempre dal file.">
-      <Blocco titolo="Versioni" nota="Il vettoriale è ricostruito dal PNG del sito: il file originale va chiesto a Inrete prima della stampa.">
+      <Blocco titolo="Versioni" nota="Tutte le versioni derivano dal logo originale (inrete nuovo logo.ai, Illustrator CMYK): per la stampa si parte da quel file.">
         <div className="dx-griglia" style={{ ['--min' as string]: '320px' }}>
           <div><div className="dx-palco"><Logo larghezza={240} /></div><p className="dx-didascalia"><b>Positivo</b> · fondo bianco o grigio chiaro <F f="●" /></p></div>
           <div><div className="dx-palco dx-palco--scuro"><Logo versione="bianco" larghezza={240} /></div><p className="dx-didascalia"><b>Bianco</b> · fondi scuri e foto (sito) <F f="●" /></p></div>
           <div><div className="dx-palco dx-palco--scuro"><Logo versione="negativo" larghezza={240} /></div><p className="dx-didascalia"><b>Negativo</b> · «in» rosso su scuro <F f="○" /></p></div>
           <div><div className="dx-palco"><Logo versione="nero" larghezza={240} /></div><p className="dx-didascalia"><b>Nero</b> · solo stampa monocromatica <F f="○" /></p></div>
-          <div><div className="dx-palco dx-palco--grigio"><Logo larghezza={240} /></div><p className="dx-didascalia"><b>Su #ECECEC</b> · copertine e divisori <F f="●" /></p></div>
+          <div><div className="dx-palco dx-palco--grigio"><Logo larghezza={240} /></div><p className="dx-didascalia"><b>Su grigio filetto #DDDDDD</b> · copertine e divisori <F f="●" /></p></div>
           <div><div className="dx-palco"><Monogramma dimensione={80} /></div><p className="dx-didascalia"><b>Monogramma «in»</b> · centro dell'infografica, favicon. Non sostituisce il logo <F f="●" /></p></div>
         </div>
         <Codice>{`<Logo />                          // positivo, 200 px
@@ -47,28 +47,15 @@ export function Marchio() {
           ))}
         </div>
       </Blocco>
+      <Blocco titolo="Co-branding" nota={<>Loghi affiancati alla stessa altezza ottica, separati da un filetto verticale grigio; ognuno nei suoi colori (annuncio Inrete × OpenEconomics, 2026). <F f="●" /></>}>
+        <div className="dx-palco" style={{ maxWidth: 560, gap: 24 }}>
+          <Logo larghezza={170} /><span style={{ width: 1, height: 64, background: 'var(--ir-border)' }} /><b style={{ fontSize: 30, letterSpacing: '-.02em' }}>OpenEconomics</b>
+        </div>
+      </Blocco>
     </Pagina>
   );
 }
 
 function InvertitoLogo() {
-  return <div style={{ ['--ir-rosso' as string]: '#4A494A', ['--ir-grafite' as string]: '#E4172A' }}><Logo larghezza={150} /></div>;
-}
-
-export function SottoBrand() {
-  return (
-    <Pagina etichetta="Marchio" filigrana={<>SOTTO<br />BRAND</>} titolo="Sotto-brand e co-branding">
-      <Blocco titolo="Inrete Digital" nota={<>Digital agency del gruppo (2020). Stessa struttura del logo con «in» blu notte #003658, due punti e «Digital» in Poppins Bold. Poppins si usa solo qui. <F f="●" /></>}>
-        <div className="dx-palco" style={{ maxWidth: 420 }}><img src={asset('brand/loghi/inrete-digital.png')} alt="Inrete Digital" style={{ width: 240 }} /></div>
-      </Blocco>
-      <Blocco titolo="Inwork · Relazioni & Istituzioni" nota={<>Format di tavoli di lavoro (dal 2013). Identità separata: logotipo sottile bianco su blu #0C75AC. Non usare il blu Inwork per Inrete. <F f="●" /></>}>
-        <div className="dx-palco" style={{ maxWidth: 420, background: 'var(--ir-inwork-blu)', color: '#fff', fontWeight: 300, fontSize: 48, letterSpacing: '-.02em' }}>inwork</div>
-      </Blocco>
-      <Blocco titolo="Co-branding" nota={<>Loghi affiancati alla stessa altezza ottica, separati da un filetto verticale grigio; ognuno nei suoi colori (annuncio Inrete × OpenEconomics, 2026). <F f="●" /></>}>
-        <div className="dx-palco" style={{ maxWidth: 560, gap: 24 }}>
-          <Logo larghezza={170} /><span style={{ width: 1, height: 64, background: '#999' }} /><b style={{ fontSize: 30, letterSpacing: '-.02em' }}>OpenEconomics</b>
-        </div>
-      </Blocco>
-    </Pagina>
-  );
+  return <div style={{ ['--ir-rosso' as string]: '#4A4949', ['--ir-grafite' as string]: '#E40427' }}><Logo larghezza={150} /></div>;
 }
