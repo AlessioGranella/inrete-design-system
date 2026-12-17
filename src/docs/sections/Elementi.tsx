@@ -4,7 +4,7 @@ import { asset } from '../../asset';
 
 export function Elementi() {
   return (
-    <Pagina etichetta="Fondamenta" filigrana={<>SEG-<br />NI</>} titolo="Elementi grafici">
+    <Pagina etichetta="Fondamenta" filigrana={<>SEG-<br />NI</>} titolo="Elementi grafici" daSviluppare>
       <Blocco titolo="Anello + etichetta" nota={<>In testa a ogni sezione, a filo del margine sinistro. Il mezzo anello è tagliato dal bordo superiore. <F f="●" /></>}>
         <div className="dx-palco" style={{ justifyContent: 'flex-start', minHeight: 120, paddingTop: 30, overflow: 'hidden' }}><TestaSezione>Chi siamo</TestaSezione></div>
       </Blocco>
@@ -40,7 +40,7 @@ export function Elementi() {
 
 export function Immagini() {
   return (
-    <Pagina etichetta="Fondamenta" filigrana={<>FO-<br />TO</>} titolo="Fotografia e icone">
+    <Pagina etichetta="Fondamenta" filigrana={<>FO-<br />TO</>} titolo="Fotografia e icone" daSviluppare>
       <Blocco titolo="Fotografia" nota={<>Reportage dagli eventi di Inrete: persone reali e riconoscibili, istituzioni, palchi, tavoli. Colori naturali, nessun ritocco stilistico. In pagina: griglia 2 × 3, stesse proporzioni, 10 pt di spazio. Sul sito l'apertura è in bianco e nero con titolo su fascia rossa. <F f="●" /> Niente foto stock generiche né immagini generate. <F f="○" /></>}>
         <div className="dx-griglia" style={{ ['--min' as string]: '300px' }}>
           {['foto_lobbying', 'foto_eventi', 'foto_media'].map(f => <img key={f} className="dx-img" src={asset(`brand/foto/${f}.jpg`)} alt="" />)}
