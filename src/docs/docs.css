@@ -1,0 +1,45 @@
+/* Solo la pagina di documentazione: non fa parte del sistema. */
+body { margin: 0; }
+.dx { display: grid; grid-template-columns: 260px 1fr; min-height: 100vh; }
+.dx-nav { position: sticky; top: 0; height: 100vh; overflow-y: auto; padding: 32px 28px; border-right: 1px solid var(--ir-border); background: #FAFAFA; box-sizing: border-box; }
+.dx-nav__brand { margin-bottom: 36px; }
+.dx-nav__brand small { display: block; margin-top: 10px; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--ir-fg-label); }
+.dx-nav__group { margin-bottom: 24px; }
+.dx-nav__group h5 { margin: 0 0 8px; font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--ir-fg-muted); }
+.dx-nav__link { display: block; padding: 5px 0 5px 12px; color: var(--ir-fg); text-decoration: none; font-size: 15px; border-left: 3px solid transparent; }
+.dx-nav__link:hover { color: var(--ir-fg-accent); }
+.dx-nav__link[aria-current="true"] { border-left-color: var(--ir-rosso); font-weight: 700; }
+.dx-nav__nota { font-size: 12px; line-height: 1.5; color: var(--ir-fg-muted); margin-top: 32px; }
+.dx-main { min-width: 0; }
+.dx-pagina { padding: 0 64px 120px; max-width: 1180px; }
+.dx-testa { padding: 26px 0 48px; margin: 0 -64px 0 0; padding-right: 64px; }
+.dx-titolo { margin: 72px 0 16px; max-width: 16ch; }
+.dx-intro { max-width: 46ch; margin: 0; color: var(--ir-fg); }
+.dx-blocco { margin-top: 64px; }
+.dx-blocco__titolo { margin: 0 0 8px; }
+.dx-nota { max-width: 70ch; color: var(--ir-fg-muted); margin: 0 0 24px; font-size: 16px; }
+.dx-fonte { display: inline-block; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; padding: 2px 6px; vertical-align: middle; }
+.dx-fonte--ril { background: var(--ir-grigio-fondo); color: var(--ir-fg-label); }
+.dx-fonte--der { background: var(--ir-rosso); color: #fff; }
+.dx-griglia { display: grid; gap: 20px; grid-template-columns: repeat(auto-fill, minmax(var(--min, 220px), 1fr)); }
+.dx-palco { border: 1px solid var(--ir-border); padding: 40px; display: flex; align-items: center; justify-content: center; min-height: 160px; position: relative; flex-wrap: wrap; gap: 24px; }
+.dx-palco--grigio { background: var(--ir-grigio-fondo); border-color: transparent; }
+.dx-palco--scuro { background: var(--ir-scuro); border-color: transparent; color: #fff; }
+.dx-didascalia { font-size: 14px; color: var(--ir-fg-muted); margin-top: 8px; }
+.dx-didascalia b { color: var(--ir-fg); }
+.dx-code { background: #F6F6F6; border-left: 3px solid var(--ir-rosso); padding: 16px 20px; font: 13px/1.6 ui-monospace, Menlo, monospace; overflow-x: auto; white-space: pre; margin: 16px 0 0; }
+.dx-code b { color: var(--ir-rosso-700); font-weight: 700; }
+.dx-sw { cursor: pointer; text-align: left; border: 0; background: none; padding: 0; font: inherit; color: inherit; }
+.dx-sw__chip { height: 110px; margin-bottom: 10px; }
+.dx-sw__chip--bordo { box-shadow: inset 0 0 0 1px var(--ir-border); }
+.dx-sw__nome { font-weight: 700; font-size: 16px; }
+.dx-sw__val { font: 13px/1.5 ui-monospace, Menlo, monospace; color: var(--ir-fg-label); }
+.dx-sw__uso { font-size: 14px; line-height: 1.45; margin-top: 4px; }
+.dx-sbagliato { position: relative; overflow: hidden; }
+.dx-sbagliato::after { content: ""; position: absolute; left: -10%; top: 50%; width: 120%; height: 2px; background: var(--ir-rosso); transform: rotate(-24deg); }
+.dx-img { width: 100%; display: block; border: 1px solid var(--ir-border); }
+.dx-scala { display: grid; grid-template-columns: repeat(10, 1fr); }
+.dx-scala div { height: 72px; padding: 6px; font: 11px/1.3 ui-monospace, Menlo, monospace; display: flex; flex-direction: column; justify-content: flex-end; }
+.dx-tipo td:nth-child(2) { max-width: 380px; }
+.dx-a4 { width: 842px; height: 595px; position: relative; overflow: hidden; background: #fff; transform-origin: top left; box-shadow: 0 0 0 1px var(--ir-border); }
+@media (max-width: 900px) { .dx { grid-template-columns: 1fr; } .dx-nav { position: static; height: auto; } .dx-pagina { padding: 0 20px 80px; } .dx-testa { margin: 0; padding-right: 0; } }

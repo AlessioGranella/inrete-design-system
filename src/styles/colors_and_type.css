@@ -1,0 +1,148 @@
+/* ============================================================================
+   INRETE — Design System · Fondamenta: colore, tipografia, spazio, forma.
+
+   ● = rilevato (company profile 2025 e sito in-rete.net, vedi brandbook v0.1)
+   ◆ = deciso con Alessio (17/12/2026): rosso definitivo = rosso del logo
+   ○ = derivato per completare il sistema (da confermare con Inrete)
+
+   Fonte di verità dei token. Specchio JS in ../tokens.ts: tenerli allineati
+   a mano, insieme a ../../DESIGN.md.
+   ========================================================================== */
+
+/* -------------------------------------------------------------- CARATTERI
+   ● Montserrat ExtraBold: display (numeri chiave, filigrane, parole di copertina)
+   ● Roboto: titoli, testo, interfaccia
+   ● Poppins Bold: solo il sotto-brand Inrete Digital
+   Pacchetti @fontsource (OFL / Apache 2.0), importati in docs/main.tsx. */
+
+:root {
+  /* ============================================== PALETTE DEL MARCHIO */
+  --ir-rosso:   #E4172A;  /* ◆ Rosso Inrete — dal logo. Unico rosso ammesso */
+  --ir-grafite: #4A494A;  /* ● «rete» e payoff del logo */
+  --ir-nero:    #000000;  /* ● testo corrente e titoli */
+  --ir-bianco:  #FFFFFF;  /* ● fondo delle pagine */
+
+  /* ---------------------------------------------------------- NEUTRI
+     ● Nei materiali ci sono 5 grigi chiari quasi uguali (#EBEBEB, #ECECEC,
+     #EFEFEF, #DBDBDB, #D2D2D2): ○ ridotti a tre livelli. */
+  --ir-grigio-etichetta: #434343;  /* ● etichetta di sezione */
+  --ir-grigio-testo:     #6B6B6B;  /* ○ testo secondario (5,33:1 su bianco) */
+  --ir-grigio-filetto:   #DDDDDD;  /* ● bordi card e tabelle (sito) */
+  --ir-grigio-filigrana: #EBEBEB;  /* ● titoli in filigrana, parte grigia dell'anello */
+  --ir-grigio-fondo:     #ECECEC;  /* ● pagine divisorie, box icone, muro loghi */
+  --ir-grigio-forte:     #DBDBDB;  /* ● filigrana sulle pagine divisorie */
+  --ir-scuro:            #272727;  /* ● fasce scure del sito */
+  --ir-salmone:          #F9C5B7;  /* ● solo archi della copertina tipografica */
+
+  /* ------------------------------------------------ SCALA DEL ROSSO ○
+     OKLab, stessa tinta del 500. Per stati di interfaccia e grafici:
+     nel marchio e nei testi si usa solo il 500. */
+  --ir-rosso-50:#FFF0EE; --ir-rosso-100:#FFDDD9; --ir-rosso-200:#FFC0B9; --ir-rosso-300:#FF988F; --ir-rosso-400:#FA6962;
+  --ir-rosso-500:#E4172A; --ir-rosso-600:#C5001A; --ir-rosso-700:#A70008; --ir-rosso-800:#8A0000; --ir-rosso-900:#6D0000;
+
+  /* ---------------------------------------- AREE DI SERVIZIO ●
+     Solo per distinguere le cinque aree (infografica, grafici, segnaposti).
+     Mai per titoli, pulsanti, fondi di pagina. */
+  --ir-area-lobbying:     #1A648B;
+  --ir-area-eventi:       #B02B56;
+  --ir-area-comunicazione:#4E4E50;
+  --ir-area-digital:      #E83C3C;
+  --ir-area-healthcare:   #008B6A;
+
+  /* ------------------------------------------- SOTTO-BRAND ● */
+  --ir-digital-blu: #003658;  /* Inrete Digital */
+  --ir-inwork-blu:  #0C75AC;  /* Inwork · Relazioni & Istituzioni */
+
+  /* ------------------------------------------------ TOKEN SEMANTICI
+     I componenti usano solo questi. */
+  --ir-bg:            var(--ir-bianco);
+  --ir-bg-soft:       var(--ir-grigio-fondo);
+  --ir-bg-dark:       var(--ir-scuro);
+  --ir-bg-brand:      var(--ir-rosso);
+
+  --ir-fg:            var(--ir-nero);
+  --ir-fg-label:      var(--ir-grigio-etichetta);
+  --ir-fg-muted:      var(--ir-grigio-testo);
+  --ir-fg-accent:     var(--ir-rosso);      /* 4,71:1 su bianco: ok anche per testo */
+  --ir-on-dark:       var(--ir-bianco);
+  --ir-on-brand:      var(--ir-bianco);     /* 4,71:1 */
+
+  --ir-border:        var(--ir-grigio-filetto);
+  --ir-border-strong: var(--ir-nero);
+  --ir-rule-accent:   var(--ir-rosso);
+  --ir-focus:         var(--ir-rosso);
+
+  /* ---------------------------------------------------- FAMIGLIE */
+  --ir-font-display: 'Montserrat', 'Arial Black', sans-serif;
+  --ir-font:         'Roboto', 'Helvetica Neue', Arial, sans-serif;
+  --ir-font-digital: 'Poppins', 'Roboto', sans-serif;
+
+  /* ----------------------------------------- SCALA TIPOGRAFICA — WEB
+     ● dal sito (1440 px): titolo pagina 60/71, sezione 40, card 24/30,
+     apertura 26/35, link 18/24, menu 16. ○ display e mobile derivati. */
+  --ir-fs-display: clamp(56px, 7vw, 96px);   /* Montserrat 800 — numeri, filigrane */
+  --ir-fs-h1:      clamp(40px, 4.2vw, 60px); /* Roboto 700 / 1.18 */
+  --ir-fs-h2:      clamp(30px, 2.8vw, 40px); /* Roboto 700 / 1.2 */
+  --ir-fs-h3:      24px;                     /* Roboto 700 / 1.25 */
+  --ir-fs-h4:      20px;                     /* Roboto 700 / 1.35 — titolo di paragrafo */
+  --ir-fs-lead:    clamp(20px, 1.8vw, 26px); /* Roboto 400 / 1.35 */
+  --ir-fs-body:    17px;                     /* Roboto 400 / 1.5 */
+  --ir-fs-small:   14px;
+  --ir-fs-label:   15px;                     /* Roboto 700 maiuscolo — etichetta di sezione */
+  --ir-fs-min:     12px;                     /* ○ mai sotto */
+
+  --ir-lh-tight: 1.1;
+  --ir-lh-title: 1.2;
+  --ir-lh-body:  1.5;
+
+  /* ----------------------------------------- SCALA TIPOGRAFICA — STAMPA ●
+     Company profile A4 orizzontale (842 × 595 pt). */
+  --ir-pt-display:   70pt;  /* numeri chiave, Montserrat 800 */
+  --ir-pt-filigrana: 60pt;  /* Montserrat 800 / 64,8 pt, #EBEBEB */
+  --ir-pt-titolo:    15pt;  /* Roboto Bold / 20,7 pt */
+  --ir-pt-etichetta: 15pt;  /* Roboto Bold maiuscolo, #434343 */
+  --ir-pt-testo:     12pt;  /* Roboto Regular / 16,6 pt */
+  --ir-pt-nota:      8.5pt; /* elenchi su box rosso */
+
+  /* ---------------------------------------------------- SPAZIO ○
+     Passo 4 px. Il ritmo verticale del company profile è 12 pt (= 16 px). */
+  --ir-s-1: 4px;  --ir-s-2: 8px;  --ir-s-3: 12px; --ir-s-4: 16px; --ir-s-5: 24px;
+  --ir-s-6: 32px; --ir-s-7: 48px; --ir-s-8: 64px; --ir-s-9: 96px; --ir-s-10: 128px;
+
+  /* ---------------------------------------------------- LAYOUT ● */
+  --ir-container: 1180px;   /* larghezza contenuti del sito (130 → 1310 a 1440) */
+  --ir-gutter:    20px;     /* spazio tra le card */
+  --ir-margine:   clamp(20px, 5vw, 64px);
+
+  /* ---------------------------------------------------- FORMA ● */
+  --ir-radius: 0;           /* spigoli vivi ovunque */
+  --ir-bordo:  1px;         /* card e tabelle */
+  --ir-filetto-accento: 3px;/* filetto rosso sotto le card, sottolineatura dei link */
+  --ir-filetto-titolo: 3px; /* filetto nero a sinistra dei titoli di sezione */
+  --ir-filetto-titolo-l: 150px;
+  --ir-ombra: none;         /* ○ niente ombre */
+
+  --ir-durata: 180ms;
+  --ir-easing: cubic-bezier(.2, .7, .2, 1);
+}
+
+/* -------------------------------------------------------------- BASE */
+.ir *, .ir *::before, .ir *::after, .ir-root *, .ir-root *::before, .ir-root *::after { box-sizing: border-box; }
+.ir, .ir-root {
+  font-family: var(--ir-font);
+  font-size: var(--ir-fs-body);
+  line-height: var(--ir-lh-body);
+  color: var(--ir-fg);
+  background: var(--ir-bg);
+  -webkit-font-smoothing: antialiased;
+}
+.ir-display { font-family: var(--ir-font-display); font-weight: 800; font-size: var(--ir-fs-display); line-height: .95; text-transform: uppercase; letter-spacing: -.01em; }
+.ir-h1 { font-weight: 700; font-size: var(--ir-fs-h1); line-height: 1.18; letter-spacing: -.01em; }
+.ir-h2 { font-weight: 700; font-size: var(--ir-fs-h2); line-height: var(--ir-lh-title); }
+.ir-h3 { font-weight: 700; font-size: var(--ir-fs-h3); line-height: 1.25; }
+.ir-h4 { font-weight: 700; font-size: var(--ir-fs-h4); line-height: 1.35; }
+.ir-lead { font-size: var(--ir-fs-lead); line-height: 1.35; }
+.ir-body { font-size: var(--ir-fs-body); line-height: var(--ir-lh-body); }
+.ir-body b, .ir-body strong { font-weight: 700; }
+.ir-small { font-size: var(--ir-fs-small); line-height: 1.45; }
+.ir-label { font-weight: 700; font-size: var(--ir-fs-label); line-height: 1.2; text-transform: uppercase; color: var(--ir-fg-label); }
