@@ -8,7 +8,7 @@ export function Inizio() {
     <Pagina etichetta="Partire da qui" filigrana={<>DESI-<br />GN</>} titolo="Design system Inrete"
       intro="Colori, caratteri, spazi e componenti di Inrete, pronti per siti, landing, documenti e presentazioni.">
       <Blocco titolo="Da dove viene">
-        <p className="ir-body" style={{ maxWidth: '68ch' }}>
+        <p className="ir-body">
           Inrete non ha un manuale d'identità. Questo sistema traduce in codice il <a href={asset('brand/Inrete_Brandbook_v0.2.pdf')}>brandbook v0.2</a>,
           che a sua volta raccoglie le regole già in uso nel <b>company profile 2025</b> e nel sito <b>in-rete.net</b> e nel logo originale (file Illustrator).
           Ogni regola dichiara la sua origine:
