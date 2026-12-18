@@ -36,8 +36,8 @@ export function DownloadAsset() {
 export function DownloadBrandbook() {
   return (
     <Pagina etichetta="Download" filigrana={<>BRAND-<br />BOOK</>} titolo="Download brandbook">
-      <Blocco titolo="Brandbook v0.2" nota="PDF, 25 pagine A4 orizzontali: marchio, colore, tipografia, elementi grafici, modelli.">
-        <Tabella file={[['Brandbook v0.2', 'brand/Inrete_Brandbook_v0.2.pdf', 'PDF · 25 pagine A4 orizzontali']]} />
+      <Blocco titolo="Brandbook di transizione v0.3" nota="PDF, 25 pagine A4 orizzontali: marchio, colore, tipografia, elementi grafici, modelli.">
+        <Tabella file={[['Brandbook di transizione v0.3', 'brand/Inrete_Brandbook_v0.3.pdf', 'PDF · 25 pagine A4 orizzontali']]} />
       </Blocco>
     </Pagina>
   );

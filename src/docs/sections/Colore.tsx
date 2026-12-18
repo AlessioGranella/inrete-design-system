@@ -46,7 +46,7 @@ export function Colore() {
           </tbody>
         </table>
       </Blocco>
-      <Blocco titolo="Aree di servizio" nota="Un colore per area. Per l'infografica «Cosa facciamo», grafici e segnaposti di area; mai per titoli, fondi di pagina o pulsanti.">
+      <Blocco titolo="Aree di servizio" nota="Presenti solo nell'infografica «Cosa facciamo». Da usare solo in caso di necessità per distinguere elementi diversi, mai come fondi.">
         <Campioni colori={AREE} min={160} />
       </Blocco>
     </Pagina>
