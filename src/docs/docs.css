@@ -29,7 +29,7 @@ body { margin: 0; }
 .dx-didascalia b { color: var(--ir-fg); }
 .dx-code { background: #F6F6F6; border-left: 3px solid var(--ir-rosso); padding: 16px 20px; font: 13px/1.6 ui-monospace, Menlo, monospace; overflow-x: auto; white-space: pre; margin: 16px 0 0; }
 .dx-code b { color: var(--ir-rosso-700); font-weight: 700; }
-.dx-sw { cursor: pointer; text-align: left; border: 0; background: none; padding: 0; font: inherit; color: inherit; }
+.dx-sw { cursor: pointer; text-align: left; display: flex; flex-direction: column; justify-content: flex-start; align-self: start; width: 100%; border: 0; background: none; padding: 0; font: inherit; color: inherit; }
 .dx-sw__chip { height: 110px; margin-bottom: 10px; }
 .dx-sw__chip--bordo { box-shadow: inset 0 0 0 1px var(--ir-border); }
 .dx-sw__nome { font-weight: 700; font-size: 16px; }

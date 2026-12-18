@@ -8,7 +8,7 @@ import { Spazio } from './sections/Spazio';
 import { Elementi, Immagini } from './sections/Elementi';
 import { Componenti } from './sections/Componenti';
 import { Modelli } from './sections/Modelli';
-import { Download } from './sections/Download';
+import { DownloadAsset, DownloadBrandbook } from './sections/Download';
 import { Icone } from './sections/Icone';
 
 const NAV: { gruppo: string; voci: { id: string; label: string; el: JSX.Element }[] }[] = [
@@ -27,7 +27,10 @@ const NAV: { gruppo: string; voci: { id: string; label: string; el: JSX.Element 
   { gruppo: 'Costruire', voci: [
     { id: 'componenti', label: 'Componenti', el: <Componenti /> },
     { id: 'modelli', label: 'Modelli di pagina', el: <Modelli /> },
-    { id: 'download', label: 'Download', el: <Download /> },
+  ]},
+  { gruppo: 'Download', voci: [
+    { id: 'download', label: 'Download asset', el: <DownloadAsset /> },
+    { id: 'brandbook', label: 'Download brandbook', el: <DownloadBrandbook /> },
   ]},
 ];
 const VOCI = NAV.flatMap(g => g.voci);

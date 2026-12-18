@@ -39,7 +39,6 @@ export function Tipografia() {
           <li>Testo allineato a sinistra, a bandiera. Mai giustificato. <F f="●" /></li>
           <li>Titoli con maiuscola solo iniziale; maiuscolo solo per etichette, display, città e citazioni. <F f="●" /></li>
           <li>Le parole in filigrana vanno a capo con il trattino («CHI SIA-/MO»). <F f="●" /></li>
-          <li>Righe di testo tra 55 e 75 caratteri. <F f="○" /></li>
         </ul>
       </Blocco>
     </Pagina>

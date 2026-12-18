@@ -9,9 +9,9 @@ export function Inizio() {
       intro="Colori, caratteri, spazi e componenti di Inrete, pronti per siti, landing, documenti e presentazioni.">
       <Blocco titolo="Da dove viene">
         <p className="ir-body">
-          Inrete non ha un manuale d'identità. Questo sistema traduce in codice il <a href={asset('brand/Inrete_Brandbook_v0.2.pdf')}>brandbook v0.2</a>,
-          che a sua volta raccoglie le regole già in uso nel <b>company profile 2025</b> e nel sito <b>in-rete.net</b> e nel logo originale (file Illustrator).
-          Ogni regola dichiara la sua origine:
+          Non abbiamo ancora a disposizione un Brand Book e un Design System di Inrete. Per procedere nella realizzazione di POC e MVP,
+          abbiamo creato una versione di entrambi campionata su logo vettoriale, <b>company profile 2025</b> e sito <b>in-rete.net</b> e nel logo originale (file Illustrator).
+          Per ogni elemento è stata indicata l'origine:
         </p>
         <Elenco voci={[
           <><F f="●" /> applicata nei materiali di Inrete: misura o colore letto dai file</>,

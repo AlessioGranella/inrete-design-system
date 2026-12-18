@@ -49,7 +49,7 @@ export function Marchio() {
       </Blocco>
       <Blocco titolo="Co-branding" nota={<>Loghi affiancati alla stessa altezza ottica, separati da un filetto verticale grigio; ognuno nei suoi colori (annuncio Inrete × OpenEconomics, 2026). <F f="●" /></>}>
         <div className="dx-palco" style={{ maxWidth: 560, gap: 24 }}>
-          <Logo larghezza={170} /><span style={{ width: 1, height: 64, background: 'var(--ir-border)' }} /><b style={{ fontSize: 30, letterSpacing: '-.02em' }}>OpenEconomics</b>
+          <Logo larghezza={170} /><span style={{ width: 1, height: 64, background: 'var(--ir-border)' }} /><img src={asset('brand/loghi/partner/openeconomics-logo.svg')} alt="OpenEconomics" style={{ height: 30, width: 'auto' }} />
         </div>
       </Blocco>
     </Pagina>
