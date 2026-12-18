@@ -6,6 +6,7 @@ const FILE: [string, string, string][] = [
   ['Logo bianco', 'brand/loghi/inrete-logo-bianco.svg', 'SVG · fondi scuri e foto'],
   ['Logo negativo', 'brand/loghi/inrete-logo-negativo.svg', 'SVG · «in» rosso, «rete» bianco'],
   ['Monogramma «in»', 'brand/loghi/inrete-monogramma-in.svg', 'SVG · favicon, infografica'],
+  ['Set di icone', 'brand/icone/inrete-icone.zip', 'ZIP · 30 icone in SVG + PNG 512 px'],
   ['Brandbook v0.2', 'brand/Inrete_Brandbook_v0.2.pdf', 'PDF · 25 pagine A4 orizzontali'],
 ];
 

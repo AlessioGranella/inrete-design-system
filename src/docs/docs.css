@@ -44,3 +44,9 @@ body { margin: 0; }
 .dx-a4 { width: 842px; height: 595px; position: relative; overflow: hidden; background: #fff; transform-origin: top left; box-shadow: 0 0 0 1px var(--ir-border); }
 @media (max-width: 900px) { .dx { grid-template-columns: 1fr; } .dx-nav { position: static; height: auto; } .dx-pagina { padding: 0 20px 80px; } .dx-testa { margin: 0; padding-right: 0; } }
 .dx-da-sviluppare { margin: 0 0 24px; padding: 2px 0 2px 10px; border-left: 3px solid var(--ir-rule-accent); font-style: italic; font-size: 16px; color: var(--ir-fg-label); position: relative; z-index: 1; }
+.dx-icona { margin: 0; }
+.dx-icona__tile { aspect-ratio: 1; background: var(--ir-grigio-filetto); display: flex; align-items: center; justify-content: center; color: var(--ir-rosso); }
+.dx-icona figcaption { margin-top: 8px; font-size: 14px; display: flex; flex-direction: column; gap: 2px; }
+.dx-icona__file { color: var(--ir-fg-muted); font-size: 12px; font-family: ui-monospace, Menlo, monospace; }
+.dx-icona__dl { display: flex; gap: 14px; margin-top: 4px; }
+.dx-icona__dl a { color: var(--ir-rosso); font-weight: 700; font-size: 13px; text-decoration: none; border-bottom: 2px solid currentColor; }

@@ -9,6 +9,7 @@ import { Elementi, Immagini } from './sections/Elementi';
 import { Componenti } from './sections/Componenti';
 import { Modelli } from './sections/Modelli';
 import { Download } from './sections/Download';
+import { Icone } from './sections/Icone';
 
 const NAV: { gruppo: string; voci: { id: string; label: string; el: JSX.Element }[] }[] = [
   { gruppo: 'Partire da qui', voci: [{ id: 'inizio', label: 'Come funziona', el: <Inizio /> }] },
@@ -21,6 +22,7 @@ const NAV: { gruppo: string; voci: { id: string; label: string; el: JSX.Element 
     { id: 'spazio', label: 'Spazio e griglia', el: <Spazio /> },
     { id: 'elementi', label: 'Elementi grafici', el: <Elementi /> },
     { id: 'immagini', label: 'Fotografia e icone', el: <Immagini /> },
+    { id: 'icone', label: 'Set di icone', el: <Icone /> },
   ]},
   { gruppo: 'Costruire', voci: [
     { id: 'componenti', label: 'Componenti', el: <Componenti /> },

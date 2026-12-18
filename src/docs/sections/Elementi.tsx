@@ -46,7 +46,7 @@ export function Immagini() {
           {['foto_lobbying', 'foto_eventi', 'foto_media'].map(f => <img key={f} className="dx-img" src={asset(`brand/foto/${f}.jpg`)} alt="" />)}
         </div>
       </Blocco>
-      <Blocco titolo="Icone" nota={<>Monumenti delle sedi (Duomo, Colosseo, Atomium) in rosso pieno, tratto spesso, su quadrati grigio filetto #DDDDDD; social in cerchi rossi. Disponibili solo raster dal PDF: i vettoriali vanno chiesti a Inrete. <F f="●" /></>}>
+      <Blocco titolo="Icone" nota={<>Monumenti delle sedi (Duomo, Colosseo, Atomium) in rosso pieno, tratto spesso, su quadrati grigio filetto #DDDDDD; social in cerchi rossi. Disponibili solo raster dal PDF: i vettoriali vanno chiesti a Inrete. <F f="●" /> Per tutto il resto c'è il <a href="#icone">set di icone</a> nello stesso stile. <F f="◆" /></>}>
         <div className="dx-griglia" style={{ ['--min' as string]: '320px' }}>
           <img className="dx-img" src={asset('brand/elementi/icone_sedi.jpg')} alt="Icone delle sedi" />
           <img className="dx-img" src={asset('brand/elementi/social.jpg')} alt="Icone social" />
