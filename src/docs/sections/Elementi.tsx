@@ -46,7 +46,7 @@ export function Immagini() {
           {['foto_lobbying', 'foto_eventi', 'foto_media'].map(f => <img key={f} className="dx-img" src={asset(`brand/foto/${f}.jpg`)} alt="" />)}
         </div>
       </Blocco>
-      <Blocco titolo="Infografica servizi" nota={<>Ruota a cinque settori, un colore per area, monogramma «in» al centro, testi Montserrat, elenchi a quadratini. <F f="●" /></>}>
+      <Blocco titolo="Infografica servizi" nota={<>Esempio di infografica in cui siano necessari i colori non primari: «Cosa facciamo». Ruota a cinque settori, un colore per area, monogramma «in» al centro, testi Montserrat, elenchi a quadratini. <F f="●" /></>}>
         <img className="dx-img" style={{ maxWidth: 560 }} src={asset('brand/elementi/ruota_servizi.jpg')} alt="Ruota dei servizi" />
       </Blocco>
     </Pagina>

@@ -50,3 +50,5 @@ body { margin: 0; }
 .dx-icona__file { color: var(--ir-fg-muted); font-size: 12px; font-family: ui-monospace, Menlo, monospace; }
 .dx-icona__dl { display: flex; gap: 14px; margin-top: 4px; }
 .dx-icona__dl a { color: var(--ir-rosso); font-weight: 700; font-size: 13px; text-decoration: none; border-bottom: 2px solid currentColor; }
+.dx-a4-mini { width: 507px; height: 359px; overflow: hidden; border: 1px solid var(--ir-border); }
+.dx-a4-mini .dx-a4 { zoom: .6; }
