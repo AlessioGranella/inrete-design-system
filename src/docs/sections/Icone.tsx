@@ -16,8 +16,8 @@ export function Icona({ nome, dimensione = 64 }: { nome: string; dimensione?: nu
 export function Icone() {
   return (
     <Pagina etichetta="Fondamenta" filigrana={<>ICO-<br />NE</>} titolo="Icone"
-      intro={<>Set base di {ICONE.length} icone disegnate nello stile delle icone delle sedi (Duomo, Colosseo). Ogni icona si scarica in SVG e in PNG.</>}>
-      <Blocco titolo="Regole" nota={<>Griglia 64 × 64 con area utile 6–58. Solo contorno, tratto costante 2,5 su 64, estremità tronche, angoli vivi, archi a tutto sesto come le finestre del Duomo. Un solo colore: rosso #E40427, oppure bianco su foto e fondi scuri. Nei materiali stanno su quadrati grigio filetto #DDDDDD, come le icone delle sedi. <F f="◆" /> Non riempire, non aggiungere ombre, non mescolare con icone di altri set. <F f="○" /></>}>
+      intro={<>Set base di {ICONE.length} icone a tratto, nello stile del Duomo del company profile. Ogni icona si scarica in SVG e in PNG.</>}>
+      <Blocco titolo="Regole" nota={<>Griglia 64 × 64 con area utile 6–58. Solo contorno, tratto costante 2,5 su 64, estremità tronche, angoli vivi, archi a tutto sesto come le finestre del Duomo. Un solo colore: rosso #E40427, oppure bianco su foto e fondi scuri. Nei materiali stanno su quadrati grigio filetto #DDDDDD. <F f="◆" /> Non riempire, non aggiungere ombre, non mescolare con icone di altri set. <F f="○" /></>}>
         <a className="ir-link-azione ir-link-azione--sinistra" style={{ minWidth: 0 }} href={asset('brand/icone/inrete-icone.zip')} download>Scarica tutto il set (ZIP · SVG + PNG)</a>
       </Blocco>
       <Blocco titolo="Il set">

@@ -21,8 +21,8 @@ const NAV: { gruppo: string; voci: { id: string; label: string; el: JSX.Element 
     { id: 'tipografia', label: 'Tipografia', el: <Tipografia /> },
     { id: 'spazio', label: 'Spazio e griglia', el: <Spazio /> },
     { id: 'elementi', label: 'Elementi grafici', el: <Elementi /> },
-    { id: 'immagini', label: 'Fotografia e icone', el: <Immagini /> },
-    { id: 'icone', label: 'Set di icone', el: <Icone /> },
+    { id: 'immagini', label: 'Fotografia', el: <Immagini /> },
+    { id: 'icone', label: 'Icone', el: <Icone /> },
   ]},
   { gruppo: 'Costruire', voci: [
     { id: 'componenti', label: 'Componenti', el: <Componenti /> },

@@ -26,4 +26,4 @@ Design system di **Inrete** (società del gruppo OpenEconomics). È il brand di 
 - Logo: fonte = `../Brandbook/assets/inrete nuovo logo.ai` (CMYK). build.py ne estrae i tracciati con pdftocairo.
   CMYK → sRGB: Coated FOGRA39, colorimetrico relativo + compensazione del punto nero (come Illustrator).
 - Path degli asset sempre via `asset()` (`src/asset.ts`).
-- Icone delle sedi solo raster (dal PDF). Set di icone base: `python3 scripts/icone.py` rigenera SVG/PNG/ZIP e `src/icone.ts` (mai a mano).
+- Le vecchie icone raster del PDF (sedi, social) sono fuori dal DS. Set di icone: `python3 scripts/icone.py` rigenera SVG/PNG/ZIP e `src/icone.ts` (mai a mano).
